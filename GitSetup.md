@@ -16,7 +16,7 @@ This allows us to easily update ftc-app whenever FIRST pushes an update.
     `TeamCode/`    
     This tells the ftc-app repository to ignore team code, which is what we want. We are going to clone the team's repository from GitHub into `TeamCode/`, and want to avoid "nesting" git repositories.
  2. `cd ftc-app/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/`
- 3. `git clone $ADDRESS_OF_REPOSITORY` (should be something like `git@github.com:username/repo.git`)
+ 3. `git clone $ADDRESS_OF_REPOSITORY .` (should be something like `git@github.com:username/repo.git`)
  4. In Android Studio, open Settings, click on Version Control, and change the VCS root to `TeamCode/src/main/java/org/firstinspires/ftc/teamcode/`.
 
 [1]: https://github.com/settings/keys
