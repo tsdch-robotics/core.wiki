@@ -10,6 +10,9 @@ This allows us to easily update ftc-app whenever FIRST pushes an update.
     `ssh-keygen -t rsa -b 4096 -C "$COMPUTER_NAME"`
  2. Open `~/.ssh/id_rsa.pub` with a text editor and copy its contents to the clipboard.
  3. In GitHub settings, go to the [keys page][1], click on "New SSH Key", and paste the key from step 2.
+ 4. Provide git with an identity for commits. We will abuse the email field so it contains the computer name instead.
+    `git config --global user.name "Trinity Robotics"`
+    `git config --global user.email "$COMPUTER_NAME@robotics.tsdch"`
 
 # Clone team repository
  1. In ftc-app, edit .gitignore and add the following line:  
