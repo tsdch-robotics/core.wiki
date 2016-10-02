@@ -1,0 +1,1 @@
+This wiki contains information about FTC robotics. While it is intended for TSDCH's robotics teams, it may be of use to other teams as well.
