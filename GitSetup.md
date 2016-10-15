@@ -6,6 +6,7 @@ This allows us to easily update ftc-app whenever FIRST pushes an update.
  2. `git clone https://github.com/ftctechnh/ftc_app.git`
 
 # Create and add SSH key to GitHub
+*NOTE*: This step is only done once per machine.
  1. Generate a per-machine SSH key, with no passphrase and the computer's name as the comment:  
     `ssh-keygen -t rsa -b 4096 -C "$COMPUTER_NAME"`
  2. Open `~/.ssh/id_rsa.pub` with a text editor and copy its contents to the clipboard.
@@ -16,7 +17,7 @@ This allows us to easily update ftc-app whenever FIRST pushes an update.
 
 # Clone team repository
  1. In ftc-app, edit .gitignore and add the following line:  
-    `TeamCode/`    
+    `TeamCode/src/main/java/`    
     This tells the ftc-app repository to ignore team code, which is what we want. We are going to clone the team's repository from GitHub into `TeamCode/`, and want to avoid "nesting" git repositories.
  2. `cd ftc-app/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/`
  3. `git clone $ADDRESS_OF_REPOSITORY .` (should be something like `git@github.com:username/repo.git`)
