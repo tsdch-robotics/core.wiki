@@ -22,6 +22,7 @@ This is sourced from the FTC SDK manual, Appendix B.
 Most of these are in the Main settings unless otherwise specified.
   - *Disable animations*: in Settings > Developer Tools > Window/Transition/Animator scale, set to Animation off
   - *Disable sync*: in Quick settings > pull down menu, click Sync to disable
+  - *Disable network notification*: in Settings > WiFi > Advanced, uncheck Network notification
   - *Display*
     - Brightness: turn off auto-brightness
     - Auto-rotate: off
