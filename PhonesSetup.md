@@ -6,8 +6,9 @@ Trinity Robotics uses the ZTE Speed for both robot controllers and driver statio
   - Disable Talkback by clicking Next
   - Select English as the language
   - Connect to a WiFi network and click Next
-  - Let the phone attempt to activate itself (this should fail which is OK)
-    - If it asks to transfer a phone number select no
+  - When the UICC error box appears, tap OK
+  - When hands-free activation appears, tap Activate
+  - Once self-service appears, tap Done or Exit
   - Turn on Airplane Mode, then turn on WiFi
   - Let sit for 2 minutes
   - Perform system updates; phone should be at `N9130V1.0.0B11` (as of this writing)
@@ -46,10 +47,11 @@ Pull down the notification shade, and tap the arrow in the upper-right corner. T
     - Daydream: off
   - *Language and Input*
     - Default: Android Keyboard (AOSP)
-    - disable all other keyboards
+    - Disable Google voice typing
   - *Security*
     - Tap Unknown sources to enable it
     - Owner info: tap Show owner info checkbox, set info to "FTC xxxz - Robot Controller/Driver Station y"
+  - *Disable animations*: in Settings > Developer tools, set Window/Transition/Animator scale to Animation off
 
 ## Installing the driver station software
 Connect the phone to a computer with Android Studio and the `ftc_app` package. Open a terminal. From the directory that adb is in (usually `~/Android/Sdk/platform-tools`), type the following command:
@@ -63,7 +65,7 @@ If updating the driver station app, first run `./adb shell pm uninstall com.qual
 ## Home screen setup
   - Delete all widgets and default icons
   - In bottom dock: Camera, FTC Driver Station, File Manager, Settings
-  - Add FTC Driver Station/Robot Controllerto middle desktop (3rd row 2nd column)
+  - Add FTC Driver Station/Robot Controller to middle desktop (3rd row 2nd column)
 
 # Pairing
   - Ensure that WiFi is enabled on both the driver station and robot controller
