@@ -72,5 +72,5 @@ If updating the driver station app, first run `./adb shell pm uninstall com.qual
   - *Robot controller*: Open the robot controller software
   - *Driver station*: Open the driver station software
   - *Driver station*: Tap the three dots in the upper right corner, tap Settings, then tap Connect with Robot Controller
-  - *Driver station*: Tap the robot controller you want to pair with
+  - *Driver station*: Tap the robot controller you want to pair with, then tap the Back button twice
   - *Robot controller*: When the invitation to connect to the driver station pops up, tap Accept
