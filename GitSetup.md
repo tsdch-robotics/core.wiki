@@ -14,7 +14,7 @@ This page describes a procedure for setting up a team's code repository on a Lin
 This allows us to easily update our copy of ftc_app whenever FIRST pushes an update.
   1. `cd` into the directory you want to keep ftc_app in
   2. `git clone https://github.com/ftctechnh/ftc_app.git`
-    - Optionally, you can add `ftc_yyyy` to the end of the command if you want to keep multiple teams' code on the same machine. If you do this, change all mentions of `ftc_app` to `ftc_yyyy`
+    - If you want to keep multiple teams' code on the same machine, create a different parent directory for each team and then clone ftc_app.
 
 # Clone team repository
   1. In `ftc_app`, edit .gitignore and add the following line:  
